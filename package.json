@@ -1,0 +1,15 @@
+{
+  "name": "newyear-flower-letter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "build:audio": "node scripts/build-original-audio.mjs"
+  }
+}
